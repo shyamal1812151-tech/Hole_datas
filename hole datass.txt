@@ -1,0 +1,8 @@
+parameters      value
+Total Production 9000000
+Spacing           4
+Burden            3.5
+Hole Depth        8
+hole Dia          150
+bauxite density   2
+OB density        2.5
